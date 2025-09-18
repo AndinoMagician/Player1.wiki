@@ -1,0 +1,30 @@
+Welcome to the Player1 wiki!
+
+Aim: To create a responsive character controller. 
+
+Sprint 1
+
+My goal is to design a character that feels incredible to control. To do that I’m starting completely from scratch and building the controller from the ground up. I’m drawing inspiration from games like Celeste, Hollow Knight, and Metroid Dread, all of which have famously tight, precise movement.
+
+I want instant responsiveness—no input lag, no floaty jumping, no sliding after the arrow key is released. The player should feel fully in control at every moment, with minimal start-and-stop delay.
+
+For now I’m using a simple placeholder character that I’m animating myself. This lets me focus on mechanics first and refine visuals later. My target is to finish the core controller mechanics by week 9, and to have at least a rough design of the final character sketched out.
+
+I’m experimenting with how many frames each action needs, making sure key poses stand out and adding follow-through with secondary motions. The design will stay basic because there’s a lot of animation work ahead:
+
+Idle
+
+Move
+
+Jump / Fall
+
+Attack (straight, up, down)
+
+Glide
+
+Knocked
+
+Dash
+
+This sprint is all about locking in that responsive “feel” before worrying about polish.
+
