@@ -29,3 +29,5 @@ Dash
 This sprint is all about locking in that responsive “feel” before worrying about polish.
 
 <img width="360" height="360" alt="BillyIdle_00004" src="https://github.com/user-attachments/assets/e728aa77-9316-45d9-9b55-59a0e29d6601" />
+
+Every game I am taking inspiration from uses tight controls with very fine tuning. I have created the player script to be easily adjustable within the inspector. For example the  Move, Jump, Double Jump, buffers, Dash, Glide, gravity can be changed in realtime to test movements and speeds. 
