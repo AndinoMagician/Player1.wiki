@@ -3,12 +3,16 @@ Sprint 2
 
 Implementing the code for the attacks was pretty straight forward. I simply have the button input for the attack then added if pressing W it would perform a up attack. If pressing S and is not grounded it would perform the down attack. The buttons all work correctly I have not set up any hit boxes yet, I am just trying to get it to run correctly first. 
 
+
+
 Getting the animations to blend correctly turned out trickier than expected. I need three attack types: standard, upward, and downward, but when I first wired them in, each attack state transitioned from Any State directly to the attack. The problem: if I jumped and pressed the attack button, the attack played for a single frame before reverting to the Jump/Fall animation.
 
 
 After a lot of trial and error (and some frantic Googling), I discovered that creating a new animation layer and adjusting its weight allows the attack animation to override the base layer. Now, when I attack mid-air, the attack plays fully before returning to the Jump/Fall state. Exactly the behavior I wanted.
 
-![AnimatorPlayer1](https://github.com/user-attachments/assets/42768d7b-0653-4186-95aa-3ac653de5d1b)
+![AnimatorPlayer1](https://github.com
+<img width="767" height="407" alt="AttackCode" src="https://github.com/user-attachments/assets/806565cd-36d0-4865-849c-f55c5a268af6" />
+/user-attachments/assets/42768d7b-0653-4186-95aa-3ac653de5d1b)
 
 # Adding a Dash
 
