@@ -31,7 +31,8 @@ Fall prep: 5 frames easing into the descent.
 
 Because the clip doesn’t loop, it naturally hangs on the final pose until the Fall state takes over.
 To keep it lively I added faint motion blur on fast-moving limbs—a tiny detail, but it helps sell the speed and gives the sprite a bit of personality.
-Note order of sprite sheet is frames top row 1,2,3, second Row 4,5,6 third row 7,8,9
+
+Note order of sprite sheet is frames Top Row 1,2,3,10 Middle Row 4,5,6,11 Bottom Row 7,8,9,12
 
 <img width="720" height="540" alt="BillyJump copy" src="https://github.com/user-attachments/assets/54611da7-71a7-4252-9fd8-dfc88868ad25" />
 
