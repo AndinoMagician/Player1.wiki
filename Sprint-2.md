@@ -1,7 +1,7 @@
 Sprint 2
 # Attacks
 
-Implementing the 
+Implementing the code for the attacks was pretty straight forward. I simply have the button input for the attack then added if pressing W it would perform a up attack. If pressing S and is not grounded it would perform the down attack. The buttons all work correctly I have not set up any hit boxes yet, I am just trying to get it to run correctly first. 
 
 Getting the animations to blend correctly turned out trickier than expected. I need three attack types: standard, upward, and downward, but when I first wired them in, each attack state transitioned from Any State directly to the attack. The problem: if I jumped and pressed the attack button, the attack played for a single frame before reverting to the Jump/Fall animation.
 
