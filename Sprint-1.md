@@ -40,9 +40,9 @@ On keyboard, though, I currently have:
 
 Space – Jump / Double Jump
 
-J – Attack
+K – Attack
 
-I – Glide
+J – Glide
 
 L – Dash (to be implemented in Sprint 2)
 
