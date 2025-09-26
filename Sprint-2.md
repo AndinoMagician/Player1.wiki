@@ -1,19 +1,36 @@
 Sprint 2
 # Attacks
 
-Implementing the code for the attacks was pretty straight forward. I simply have the button input for the attack then added if pressing W it would perform a up attack. If pressing S and is not grounded it would perform the down attack. The buttons all work correctly I have not set up any hit boxes yet, I am just trying to get it to run correctly first. 
+Implementing the attack code was pretty straightforward. I mapped a basic attack to a single button, then added conditional checks:
+If the player is holding W, the character performs an upward attack.
+If the player is holding S and not grounded, a downward attack plays.
+The inputs all work correctly, though I haven’t set up hitboxes yet, I’m focused on getting the logic running first.
+
 <img width="767" height="407" alt="AttackCode" src="https://github.com/user-attachments/assets/24917c82-023c-4ebb-bcc0-b6513a9daee2" />
 
-Getting the animations to blend correctly turned out trickier than expected. I need three attack types: standard, upward, and downward, but when I first wired them in, each attack state transitioned from Any State directly to the attack. The problem: if I jumped and pressed the attack button, the attack played for a single frame before reverting to the Jump/Fall animation.
-
+The bigger challenge was animation blending. I need three attack types: standard, upward, downward, but at first each was wired to transition from Any State directly to its clip. That worked on the ground, but in mid air the attack animation would flash for a single frame before the controller snapped back to Jump/Fall. It looked like glitchy.
 ![AnimatorPlayer1](https://github.com/user-attachments/assets/3dad8935-ab5b-4173-bbcf-34f201a4c704)
 
 
-After a lot of trial and error (and some frantic Googling), I discovered that creating a new animation layer and adjusting its weight allows the attack animation to override the base layer. Now, when I attack mid-air, the attack plays fully before returning to the Jump/Fall state. Exactly the behavior I wanted.
+After plenty of trial, error, and a bit of late night Googling, I discovered the fix: a separate animation layer with its own weight. This lets the combat layer temporarily override the base layer, so an aerial crunch now plays in full and only returns to Jump/Fall once the attack finishes.
+That tiny change completely transformed the attacks finally have the satisfying responsiveness I wanted.
 
 # The animations
 
-Within modules 7 and the GDC talk on Skullgirls I have been trying out different animations to help make the player feel more responsive. One of the rules of animation is anticipation. Which is the build up to the action. The tricky part with games and to make them feel responsive is generally we need as little anticipation as possible. If the player jumps they don't need to crouch low get ready and jump like in real life. In games they simply jump. So the anticipation is almost nothing. once the player presses the jump button the animation and the player are in the air. We can add a little anticipation but ideally we want to hit the key frame as quick as possible then maybe allow a little follow through to enphazise what has happend. Within my game I want as much detail as possible within the jump so I have made the jump 12 frames. The jump takes 3 frames to get into his key pose. There is some extra "wind" to enforce the upward movement. He is kept in this pose for another 4 frames. Then the last 5 frames are getting ready for the fall. As I have set the animation to not loop it will stay on the last frame. Then it will transition to the fall animation from there. The sprites have a bit of blur on the fast moving parts of the aniamtion to keep it feeling real. 
+I’ve been revisiting Module 7 and rewatching that Skullgirls GDC talk to refine my animation philosophy. One key lesson is anticipation, the little wind up before an action. In general animation like Disney you can afford to add as much anticipation as needed, the animations can be a little more loose and flowy, but in games it’s a balancing act: too much anticipation makes controls feel sluggish, too little and the action loses weight.
+
+For my jump animation I’m aiming for clarity and snap:
+
+Total length: 12 frames.
+
+Key pose: Hit in 3 frames with a subtle wind art overlaid to give a upward impression.
+
+Peak hold: 4 frames to give players a clear moment of lift.
+
+Fall prep: 5 frames easing into the descent.
+
+Because the clip doesn’t loop, it naturally hangs on the final pose until the Fall state takes over.
+To keep it lively I added faint motion blur on fast-moving limbs—a tiny detail, but it helps sell the speed and gives the sprite a bit of personality.
 
 <img width="720" height="540" alt="BillyJump copy" src="https://github.com/user-attachments/assets/54611da7-71a7-4252-9fd8-dfc88868ad25" />
 
