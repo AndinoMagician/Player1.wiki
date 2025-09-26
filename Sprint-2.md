@@ -9,11 +9,11 @@ The inputs all work correctly, though I haven’t set up hitboxes yet, I’m foc
 <img width="767" height="407" alt="AttackCode" src="https://github.com/user-attachments/assets/24917c82-023c-4ebb-bcc0-b6513a9daee2" />
 
 The bigger challenge was animation blending. I need three attack types: standard, upward, downward, but at first each was wired to transition from Any State directly to its clip. That worked on the ground, but in mid air the attack animation would flash for a single frame before the controller snapped back to Jump/Fall. It looked like glitchy.
-![AnimatorPlayer1](https://github.com/user-attachments/assets/3dad8935-ab5b-4173-bbcf-34f201a4c704)
-
 
 After plenty of trial, error, and a bit of late night Googling, I discovered the fix: a separate animation layer with its own weight. This lets the combat layer temporarily override the base layer, so an aerial crunch now plays in full and only returns to Jump/Fall once the attack finishes.
 That tiny change completely transformed the attacks finally have the satisfying responsiveness I wanted.
+
+![AnimatorPlayer1](https://github.com/user-attachments/assets/3dad8935-ab5b-4173-bbcf-34f201a4c704)
 
 # The animations
 
