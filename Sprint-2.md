@@ -1,4 +1,5 @@
 Sprint 2
+
 # Attacks
 
 Implementing the attack code was pretty straightforward. I mapped a basic attack to a single button, then added conditional checks:
@@ -46,6 +47,8 @@ The Up Attack can be triggered on the ground by holding Up/W and pressing the at
 
 <img width="928" height="180" alt="BarryUpAttack" src="https://github.com/user-attachments/assets/3db5fbaf-f5dc-4a6b-b446-e6208cde759a" />
 
+# Attacks and Knockback
+
 I’ve created basic trap and enemy scripts—literally just placeholders—to start testing the player’s attacks and damage interactions.
 For the game to feel responsive, the player needs to experience a clear knockback whenever they collide with a trap or enemy.
 
@@ -62,9 +65,9 @@ Rather than just bursting the player quickly across the screen, I wanted a sense
 
 <img width="620" height="540" alt="BillyDashSmall" src="https://github.com/user-attachments/assets/77d2c3e4-5523-44c3-a6f6-1b26a7f3ba6d" />
 
-# Attacks and Knockback
 
-On 
+
+ 
 
 
 
