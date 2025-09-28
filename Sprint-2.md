@@ -65,6 +65,14 @@ Rather than just bursting the player quickly across the screen, I wanted a sense
 
 <img width="620" height="540" alt="BillyDashSmall" src="https://github.com/user-attachments/assets/77d2c3e4-5523-44c3-a6f6-1b26a7f3ba6d" />
 
+# Reflection
+
+I had a lot more to show in class, this sprint most of the character’s animations are now complete. Arden and I spent time discussing how different animations can cancel one another and how to experiment with those interactions to keep the gameplay snappy.
+
+We revisited the Skullgirls animation principles and looked at other examples like Hollow Knight for their tight, precise controls. The big takeaway was to aim for animations that feel instant, with no hint of “lag,” so every input registers exactly when the player expects it.
+
+The feedback was encouraging and confirmed that I’m moving in the right direction. I’ll keep refining both the controller and the animations to create something that’s as fun and responsive to play as the games I’m drawing inspiration from.
+
 
 
  
