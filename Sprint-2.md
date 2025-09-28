@@ -47,7 +47,7 @@ The Up Attack can be triggered on the ground by holding Up/W and pressing the at
 
 <img width="928" height="180" alt="BarryUpAttack" src="https://github.com/user-attachments/assets/3db5fbaf-f5dc-4a6b-b446-e6208cde759a" />
 
-# Attacks and Knockback
+# Knockback
 
 I’ve created basic trap and enemy scripts—literally just placeholders—to start testing the player’s attacks and damage interactions.
 For the game to feel responsive, the player needs to experience a clear knockback whenever they collide with a trap or enemy.
