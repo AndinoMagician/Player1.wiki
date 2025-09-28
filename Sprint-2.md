@@ -44,9 +44,7 @@ Because Unity renders animations at the game’s full frame rate, players can’
 
 The Up Attack can be triggered on the ground by holding Up/W and pressing the attack button, or performed mid-air with the same input. That meant I had to design the animation carefully so the body returns to a neutral pose at the end. From there it can cleanly transition either to the ground’s idle state or to the fall animation if executed in mid-air.
 
-
-<img width="1856" height="360" alt="BarryUpAttack" src="https://github.com/user-attachments/assets/c9a166fd-ef35-47b6-bc92-542495143095" />
-
+<img width="928" height="180" alt="BarryUpAttack" src="https://github.com/user-attachments/assets/3db5fbaf-f5dc-4a6b-b446-e6208cde759a" />
 
 # Adding a Dash
 
