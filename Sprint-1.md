@@ -57,3 +57,11 @@ Sprint 2 will focus on adding the dash, implementing all attack variations, and 
 Here’s how my Inspector looks after Sprint 1:
 
 <img width="649" height="955" alt="PlayerInspector" src="https://github.com/user-attachments/assets/af2c54fb-3854-445e-83c3-4c7fa0db1e73" />
+
+# Reflection
+
+This sprint felt like a solid start toward a truly responsive character controller. I now have the core inputs and basic movement working well enough to demo in class, even though only a handful of the character’s animations are complete.
+
+The character itself comes from my personal project, so I’m re-using some of those animations here. Because the mechanics in this game differ, I’ll need to create a few new, project specific animations as development continues.
+
+After presenting my progress, the feedback was encouraging: keep pushing in this direction and continue refining the feel of the controls. I was also advised to study games like Skullgirls for animation principles tailored to games, a reminder that solid animation fundamentals can make gameplay feel even more responsive.
