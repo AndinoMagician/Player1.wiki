@@ -46,6 +46,14 @@ The Up Attack can be triggered on the ground by holding Up/W and pressing the at
 
 <img width="928" height="180" alt="BarryUpAttack" src="https://github.com/user-attachments/assets/3db5fbaf-f5dc-4a6b-b446-e6208cde759a" />
 
+I’ve created basic trap and enemy scripts—literally just placeholders—to start testing the player’s attacks and damage interactions.
+For the game to feel responsive, the player needs to experience a clear knockback whenever they collide with a trap or enemy.
+
+Inside the Inspector I can easily tweak both the force and direction of that knockback, as well as the duration it lasts. Right now the knockback animation is a simple six-frame clip that does the job for early testing.
+
+Next, I plan to layer in screen shake and sound effects to sell the impact. Small touches like camera shake and audio feedback go a long way toward making the hit feel powerful and the controls more satisfying.
+Even though it’s just early polish, these details will help the player experience feel tighter and more enjoyable overall.
+
 # Adding a Dash
 
 I also introduced a short, snappy dash move. At first the player’s regular movement code overrode the dash logic, so the burst never triggered correctly. The fix was simple: add a !isDashing check to the movement function. With that in place it worked perfectly.
@@ -53,6 +61,10 @@ I also introduced a short, snappy dash move. At first the player’s regular mov
 Rather than just bursting the player quickly across the screen, I wanted a sense of momentum with multiple trailing frames that “catch up” to the character. I created a custom animation using a sprite sheet with several overlapping poses, which gives the dash a cool drag-behind effect and makes it feel powerful and stylish.
 
 <img width="620" height="540" alt="BillyDashSmall" src="https://github.com/user-attachments/assets/77d2c3e4-5523-44c3-a6f6-1b26a7f3ba6d" />
+
+# Attacks and Knockback
+
+On 
 
 
 
