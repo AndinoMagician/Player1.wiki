@@ -1,0 +1,1 @@
+Coming into the final sprint for the project of Player1 there are a few areas I need to fix up in the code and add the polish needed to make the player feel more responsive. 
