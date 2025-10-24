@@ -3,6 +3,10 @@ I have changed a bit in the code to make hime feel more responsive to play. At t
 After fixing the jump/glide I also wanted to make the jump variable. A lot of games do this and it gives the player a more control. Now if you tap the jump button a small jump is executed, if the push the jump button a little longer a full height jump is executed. 
 After tweeking all the values and playing around with the jump glide along with the other mechanics such as dash, and multiple attacks the controller is starting to feel good in the hands.
 
+# Polish
 Screen Shake
+Camera
+Audio
+
  
 
