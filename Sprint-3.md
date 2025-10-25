@@ -4,8 +4,12 @@ After fixing the jump/glide I also wanted to make the jump variable. A lot of ga
 After tweeking all the values and playing around with the jump glide along with the other mechanics such as dash, and multiple attacks the controller is starting to feel good in the hands.
 
 # Polish
+The more I learn about game design the more I am understaning the importance of polish. Not nesassarily the graphics, more the "juice" how the game feels when you play it. If the character is fairly stagnate and doesn't have any "life" to it, it won't feel great to play. At the end of the day every 2D character is similar, they move across the screen, so I am constantly looking at other games to see how they make this basic mechanic feel good. 
+# Camera
+There is a lot of ways to make the player feel more responsive just with the camera movemnet. Firstly I just made the camera follow the player. While this is essintail for longer levels it feels 
 Screen Shake
-Camera
+
+
 Audio
 
  
