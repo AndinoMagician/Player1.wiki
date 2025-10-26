@@ -11,6 +11,9 @@ After refining the jump and glide, I also introduced variable jump height, a com
 
 After tweaking all these values and experimenting with the jump, glide, dash, and various attack mechanics, the controller is starting to feel tight and responsive, something that “feels good in the hands.”
 
+<img width="360" height="360" alt="BillyGlide" src="https://github.com/user-attachments/assets/5404e62f-eb87-4c6e-adeb-189cac3b0224" />
+
+
 # Polish
 The more I learn about game design, the more I understand the importance of polish. It’s not necessarily about high-end graphics but more about the “juice”, how the game feels moment to moment. If a character feels stiff or lifeless, even the most beautiful visuals can’t make up for that lack of feedback.
 
